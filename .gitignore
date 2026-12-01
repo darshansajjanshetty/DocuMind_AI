@@ -1,0 +1,22 @@
+# Environment and credentials
+.env
+.streamlit/secrets.toml
+
+# Virtual environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local uploads, indexes, and generated/private data
+uploads/
+data/
+*.pdf
+*.faiss
+*.index
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
